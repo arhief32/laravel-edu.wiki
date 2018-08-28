@@ -66,6 +66,7 @@ GET http://172.18.133.135:8181/api/<prefix>/profile
 | school_id   | required	||
 | username         | required      ||
 | password         | required      |password ini adalah hasil enkripsi dari nilai pengembalian login|
+| user_type_id         | required      ||
 
 #### Result
 
