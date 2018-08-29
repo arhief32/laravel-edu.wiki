@@ -1,5 +1,35 @@
 # Dokumentasi API dan contoh
 
+### 0.  List Sekolah
+
+#### HTTP Request
+```json
+GET http://172.18.133.137:81/WS-Edu/api/get-school
+```
+#### Result
+
+| Parameters    |  Description  |
+| ------------- |:--------------|
+|response_code| Kode response|
+|description| descripsi dari kode response |
+|data| isi dari seluruh sekolah yang terdaftar |
+
+#### Example
+
+**Response**
+```json
+{
+    "response_code": "00",
+    "description": "Login sukses",
+    "data": {
+        "username": "student01",
+        "password": "50644845050433f077a3c8c620fc0f78797d032e2e1e3c9b7ec9a5431fa1dce6aa8f565df9c44d4001f2d697918cabf40bbe8ea1e75d3d0183068fa1d953f5aa",
+        "user_type_id": 3,
+        "school_id": "0001"
+    }
+}
+```
+
 ### 1.  Login
 
 #### HTTP Request
