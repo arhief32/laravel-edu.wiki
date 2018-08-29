@@ -30,6 +30,9 @@ GET http://172.18.133.137:81/WS-Edu/api/get-school
 }
 ```
 
+***
+
+
 ### 1.  Login
 
 #### HTTP Request
@@ -77,6 +80,8 @@ POST http://172.18.133.137:81/WS-Edu/api/login
     }
 }
 ```
+
+***
 
 ### 2.  Profile
 
