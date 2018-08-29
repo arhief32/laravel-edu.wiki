@@ -4,7 +4,7 @@
 
 #### HTTP Request
 ```json
-POST http://172.18.133.135:8181/api/login
+POST http://172.18.133.137:81/WS-Edu/api/login
 ```
 #### Parameters
 
@@ -56,7 +56,7 @@ POST http://172.18.133.135:8181/api/login
 | 4             | `/parent`       |
 
 ```json
-GET http://172.18.133.135:8181/api/<prefix>/profile
+GET http://172.18.133.137:81/WS-Edu/api/<prefix>/profile
 ```
 #### Parameters
 * headers
