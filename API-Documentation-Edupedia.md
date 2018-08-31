@@ -51,7 +51,7 @@ POST http://172.18.133.137:81/WS-Edu/api/login
 
 | Parameters    |               | Description  |
 | ------------- |:-------------:| -------------|
-| school_id   | required	||
+| schoolID   | required	||
 | username         | required      ||
 | password         | required      ||
 
@@ -69,7 +69,7 @@ POST http://172.18.133.137:81/WS-Edu/api/login
 * body
 ```json
 {
-    "school_id":"0001",
+    "schoolID":"0001",
     "username":"student01",
     "password":"P@ssw0rd"
 }
@@ -83,8 +83,8 @@ POST http://172.18.133.137:81/WS-Edu/api/login
     "data": {
         "username": "student01",
         "password": "50644845050433f077a3c8c620fc0f78797d032e2e1e3c9b7ec9a5431fa1dce6aa8f565df9c44d4001f2d697918cabf40bbe8ea1e75d3d0183068fa1d953f5aa",
-        "user_type_id": 3,
-        "school_id": "0001"
+        "userTypeID": 3,
+        "schoolID": "0001"
     }
 }
 ```
@@ -106,10 +106,10 @@ GET http://172.18.133.137:81/WS-Edu/api/<prefix>/profile
 
 | Parameters    |               | Description  |
 | ------------- |:-------------:| -------------|
-| school_id   | required	||
+| schoolID   | required	||
 | username         | required      ||
 | password         | required      |password ini adalah hasil enkripsi dari nilai pengembalian login|
-| user_type_id         | required      ||
+| userTypeID         | required      ||
 
 #### Result
 
@@ -126,8 +126,8 @@ GET http://172.18.133.137:81/WS-Edu/api/<prefix>/profile
 ```json
 username:student01
 password:50644845050433f077a3c8c620fc0f78797d032e2e1e3c9b7ec9a5431fa1dce6aa8f565df9c44d4001f2d697918cabf40bbe8ea1e75d3d0183068fa1d953f5aa
-user_type_id:3
-school_id:0001
+userTypeID:3
+schoolID:0001
 ```
 
 **Response**
